@@ -1,41 +1,37 @@
 # Radim Šimánek
 
-Engineer turned regulated-AI program leader. Building privacy-first AI in pharma at Roche — and indie iOS apps that run AI on-device. Based in Basel.
+**AI strategy & transformation · Pharmaceutical R&D · Portfolio leadership**
 
-## What I'm building
+Basel, Switzerland · [LinkedIn](https://www.linkedin.com/in/radim-simanek/) · [Brain in the Loop](https://brainintheloop.com/)
 
-- **[Ahimo](https://ahimo.app)** — privacy-first iOS health app. Pairs Apple Watch + HealthKit data with the context only you can provide (mood, stress, drinks, symptoms) and uses on-device LLMs (Apple Foundation Models or MLX: SmolLM3, Qwen, Llama) to surface real personal patterns. No cloud processing of health data. [Public docs →](https://github.com/Rad1m/ahimo-public)
+At Roche Pharma Development, I help leaders decide where to invest in AI, how to judge whether it works and who will own it once the project ends. I bring more than 20 years of experience across pharmaceutical development and industrial R&D.
 
-- **[Falcata Run](https://falcatarun.com)** — Apple Watch-first sprint training app. Track reaction time, drive force, cadence, stride length, and gait symmetry at 100 Hz. Built for sprinters, coaches, and Masters athletes. [Public docs →](https://github.com/Rad1m/falcata-sprint-run-public)
+## AI strategy and clinical development at Roche
 
-## Day job — Roche
+- **Where to invest.** I’ve partnered with Finance on business cases and presented AI adoption options to senior leaders. I also built support for stopping a program to free up capacity for higher priorities.
+- **What evidence matters.** I managed the development and validation of digital endpoints derived from wearable devices across four neurological and neuromuscular conditions. In multiple sclerosis, I helped weigh clinical potential, market opportunity and expected return.
+- **How to govern delivery.** I’m building a register of AI initiatives to help teams spot duplication and reuse existing work. I co-led work to give leaders a single view of staffing, costs and risks across projects.
+- **Who takes ownership.** I’ve transferred responsibility for completed projects to the teams that run them day to day. For AI-assisted change assessments, I tested whether repeated runs identified the same impacts and required expert approval before release. I started hands-on AI workshops for non-technical colleagues.
 
-Five years at Roche leading programs at the intersection of regulation, digital health, and AI:
+## Two decisions you can explore here
 
-- **Agentic AI in regulated pharma** — building privacy-first RAG agents under a hard no-hallucination constraint. Every claim has to trace back to its source; if a fact can't be grounded in retrieved evidence, it gets discarded rather than paraphrased. That bar is high but it's the only way agentic systems are usable in pharma. Backed by MIT Professional Education's [Applied Agentic AI for Organizational Transformation](https://www.credential.net/f7326bbc-998f-4402-8a13-1f8568dc41b9) (Feb 2026).
-- **Regulatory leadership** — IVDR adoption and MDR compliance across the diagnostics portfolio; remediation with BfArM and SwissMedic; rollout of a regulatory framework across 27 EU + 4 EFTA countries.
-- **Digital endpoints** — design and validation of novel clinical endpoints from wearable devices.
-- **Federated research in multiple sclerosis** — multi-center studies with universities and clinics, shaping both technical infrastructure and legal frameworks for secure data sharing.
-- **Regulatory information lifecycle** — Veeva RIM integration, automated content generation, terminology standardization across the submission pipeline.
+These are independent examples with fictional data. They illustrate how I approach decisions in regulated R&D.
 
-## Writing
+| Question | Worked example |
+| --- | --- |
+| How should a team allocate eight weeks of specialist time? | [AI portfolio governance](https://github.com/Rad1m/ai-portfolio-governance) · Investment choices, adoption assumptions and a decision memo |
+| When should an AI-generated brief be held back? | [Responsible agentic AI](https://github.com/Rad1m/responsible-agentic-ai) · Evidence checks, human review and a release decision |
 
-- **[Brain in the Loop](https://brainintheloop.com)** — my blog on AI alignment, agentic workflows, and privacy-preserving health technology. Also on [Substack](https://substack.com/@radimsimanek).
-- [On-Device SLM Investigation](https://github.com/Rad1m/ahimo-public/blob/main/On-Device-SLM-Investigation.md) — how four 3B-class on-device models (SmolLM3, Qwen3.5, Llama-3.2, Phi-3.5) actually behave on HealthKit-style correlation prompts and agentic health-logging tool calls.
+## Selected writing
 
-## Background
+[The Rise of the AI Intern](https://brainintheloop.com/blog/rise-of-the-ai-intern-multi-agent-strategy-engine/) explores how portfolio managers redesigned market research so AI could draft a brief while people retained responsibility for the conclusions.
 
-- MIT Professional Education — [Applied Agentic AI for Organizational Transformation](https://www.credential.net/f7326bbc-998f-4402-8a13-1f8568dc41b9) (2026)
-- ETH Zürich — CAS Cyber Security (2019–2020)
-- Stanford — Energy Innovation and Emerging Technologies Certificate (2012–2013)
-- M.Sc. Applied Mechanics + B.Sc. Robotics — Technical University of Ostrava
-- 20 years across pharma, automotive, nuclear, and energy — Roche, Ansaldo Energia (gas turbines), Siemens Energy (nuclear steam turbines), Cummins, Honeywell, ŠKODA
-- Other certifications: Six Sigma Green Belt, PSM I, CSPO
-- Languages: Czech (native), English (fluent), German (working), Spanish (basic)
-- iOS / Swift / Rust / Python / on-device ML
+## Leadership & education
 
-## Elsewhere
+At Roche I coordinated regulatory work across 31 European countries and led teams across four business units. Earlier in my career I led more than 30 engineers and PhD specialists through four team leads at Honeywell and managed a €5M R&D budget at Ansaldo Energia.
 
-- 🌐 [ahimo.app](https://ahimo.app) · [falcatarun.com](https://falcatarun.com) · [brainintheloop.com](https://brainintheloop.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/radim-simanek/)
-- 🐦 [@raadim2](https://x.com/raadim2)
+I studied applied mechanics and robotics at the Technical University of Ostrava, earned a CAS in Cyber Security at ETH Zürich and completed agentic AI programs at MIT Sloan and [MIT Professional Education](https://www.credential.net/f7326bbc-998f-4402-8a13-1f8568dc41b9).
+
+## Independent projects
+
+[Ahimo](https://github.com/Rad1m/ahimo-public) explores on-device AI for personal health data. [Falcata Run](https://github.com/Rad1m/falcata-sprint-run-public) uses wearable motion data to measure sprint performance.
